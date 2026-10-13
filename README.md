@@ -88,7 +88,8 @@ pfas_al/              package: surrogate, acquisition, oracle wrappers, figures
   models.py graphs.py training.py inference.py    fragment-pair MPNN surrogate
   acquisition.py descriptors.py chemistry.py      acquisition + interfacial scoring
   geometry.py orca.py                             conformers + ORCA DFT oracle
-data/                 shipped campaign results (see Data, below)
+data/                 shipped results and inputs (see Data, below)
+  pubchem_pfas_pool.csv.gz  base_bde_dataset.csv.gz   gzipped input datasets
   ablation_studies/   source collections + the random-selection control (round_99)
 literature/           literature PFAS set, DFT BDEs, and figures_v1/ outputs
 make_fig5.py          standalone regeneration of Figure 5
@@ -97,14 +98,27 @@ pyproject.toml
 
 ## Data
 
-`data/` holds the full campaign: the surrogate's per-cycle predictions, the DFT
-oracle labels, and the derived tables behind the paper. `data/ablation_studies/`
-additionally contains the random-selection control (`round_99`) evaluated under
-the identical DFT protocol, which the random-vs-AL comparison draws from.
+`data/` holds the derived tables behind the paper and the inputs needed to run
+the campaign. `data/ablation_studies/` additionally contains the random-selection
+control (`round_99`) evaluated under the identical DFT protocol, which the
+random-vs-AL comparison draws from.
 
-Large result files (>100 MB) are tracked with **Git LFS**; install Git LFS
-(`git lfs install`) before cloning so they download as real files rather than
-pointer stubs.
+The two large input datasets are stored gzip-compressed to stay under GitHub's
+100 MB file limit:
+
+| File | Contents |
+|---|---|
+| `data/pubchem_pfas_pool.csv.gz` | OECD-filtered PubChem PFAS candidate pool |
+| `data/base_bde_dataset.csv.gz` | C–F BDE training set for the surrogate |
+
+They are read in place (pandas decompresses `.csv.gz` transparently, and
+`ProjectPaths` points at the compressed files), so there is no need to unzip them.
+
+The heavy campaign outputs are archived on Zenodo rather than in this
+repository: the per-cycle AL rounds (`data/al_rounds/`), the pretrained
+surrogate checkpoints (`data/pretrained_checkpoints/`), and the raw ORCA job
+directories. Download and extract them into `data/` to rerun the loop or the
+DFT-dependent stages. _Zenodo DOI to be added on publication._
 
 ## External data sources
 
