@@ -54,7 +54,7 @@ molar volume Vm during acquisition and an MMFF 3D volume for the reported values
 predictions, ranks it by a lower confidence bound (μ − κσ, κ = 2), and picks a
 diverse batch of 50 by k-means over 2048-bit Morgan (radius 2) fingerprints.
 Cycles 1–3 select on BDE alone; cycles 4–10 add the interfacial-activity window
-(−4.0 < log Ki < −1.5) and a minimum fluorinated-carbon count.
+(−4.0 < log Ki < −1.5) and a minimum fluorinated-carbon count of 4.
 
 **Oracle.** For each selected molecule, ETKDGv3 conformers are MMFF-optimised,
 re-optimised with r²SCAN-3c, and scored at M06-2X/def2-TZVP (single point +
