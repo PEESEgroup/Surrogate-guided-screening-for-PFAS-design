@@ -191,16 +191,16 @@ def run(*, all_al_results=None, settings=None):
             [Path(POOL_CSV)]
             if POOL_CSV
             else [
-                paths.root / "pubchem_pfas_pool.csv",
-                paths.root / "data" / "pubchem_pfas_pool.csv",
-                Path("data/pubchem_pfas_pool.csv"),
-                Path("pubchem_pfas_pool.csv"),
+                paths.root / "pubchem_pfas_pool.csv.gz",
+                paths.root / "data" / "pubchem_pfas_pool.csv.gz",
+                Path("data/pubchem_pfas_pool.csv.gz"),
+                Path("pubchem_pfas_pool.csv.gz"),
             ]
         )
         source = next((p for p in candidates if Path(p).exists()), None)
         if source is None:
             raise FileNotFoundError(
-                "pubchem_pfas_pool.csv not found; tried "
+                "pubchem_pfas_pool.csv.gz not found; tried "
                 + ", ".join(str(p) for p in candidates)
             )
         print(f"pool: {source}")

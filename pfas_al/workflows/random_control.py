@@ -33,7 +33,7 @@ import pandas as pd
 
 DEFAULTS = {
     # the pool the campaign started from, not a round's remnant
-    "POOL_CSV": "data/pubchem_pfas_pool.csv",
+    "POOL_CSV": "data/pubchem_pfas_pool.csv.gz",
     "AL_RESULTS_CSV": None,
     "SOURCE_COLLECTIONS_DIR": "data/ablation_studies/source_collections",
     "AL_RESULTS_GLOB": "**/all_al_results*.csv",

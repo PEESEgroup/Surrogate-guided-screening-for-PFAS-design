@@ -15,7 +15,7 @@ class ProjectPaths:
 
     @property
     def base_bde(self):
-        return self.root / "base_bde_dataset.csv"
+        return self.root / "base_bde_dataset.csv.gz"
 
     @property
     def external_test(self):
@@ -23,7 +23,7 @@ class ProjectPaths:
 
     @property
     def pubchem(self):
-        return self.root / "pubchem_pfas_pool.csv"
+        return self.root / "pubchem_pfas_pool.csv.gz"
 
     def round_dir(self, round_number):
         if round_number < 1:
