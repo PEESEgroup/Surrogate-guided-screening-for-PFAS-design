@@ -1,0 +1,8 @@
+first_class,second_class,first_class_label,second_class_label,n_first,n_second,median_first,median_second,median_difference_first_minus_second,mann_whitney_p,fdr_adjusted_p
+CF3,CF2_with_adjacent_perfluorinated_C,CF$_3$ cleavage carbon,"CF$_2$ with adjacent
+perfluorinated carbon",93,307,112.8744368821958,106.83708180200654,6.037355080189258,3.925095200930433e-41,1.1775285602791299e-40
+CF3,CF2_without_adjacent_perfluorinated_C,CF$_3$ cleavage carbon,"CF$_2$ without adjacent
+perfluorinated carbon",93,30,112.8744368821958,100.19914099466926,12.67529588752653,2.4011562461734977e-08,3.601734369260247e-08
+CF2_with_adjacent_perfluorinated_C,CF2_without_adjacent_perfluorinated_C,"CF$_2$ with adjacent
+perfluorinated carbon","CF$_2$ without adjacent
+perfluorinated carbon",307,30,106.83708180200654,100.19914099466926,6.637940807337273,3.5435556859717e-06,3.5435556859717e-06

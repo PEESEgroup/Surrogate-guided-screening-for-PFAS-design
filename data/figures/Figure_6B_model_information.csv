@@ -1,0 +1,11 @@
+quantity,value
+maximum_completed_AL_cycle,10.0
+n_molecules,487.0
+n_chemical_clusters,191.0
+BDE_mean,107.50853581754866
+BDE_standard_deviation,4.551097890163503
+log_Ki_mean,-3.340329132891991
+log_Ki_standard_deviation,0.7827119726760645
+Butina_distance_cutoff,0.5
+Morgan_radius,2.0
+Morgan_bits,2048.0

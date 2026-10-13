@@ -1,0 +1,46 @@
+page,slot,architecture,label,molecule
+1,0,head-tail,AL4_034,C(CCNC(=O)OCC(C(C(C(C=O)O)O)O)O)CC(=O)C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+1,1,head-tail,AL9_038,CCO[Si](CCCNC(=O)C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(OCC)OCC
+1,2,head-tail,AL7_045,COC1=CC(=CC(=C1)CNC(=O)C2=CC=CC=C2C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)OC
+1,3,head-tail,AL6_019,COC1=C(C(=CC=C1)OC)CNC(=O)C2=CC=CC=C2C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+1,4,head-tail,AL7_041,C(CCCCC=CC(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)CCCCO
+1,5,head-tail,AL4_023,COC1=CC(=C(C=C1)CNC(=O)C2=CC=CC=C2C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)OC
+1,6,head-tail,AL8_044,C1=CC=C(C=C1)N(C2=CC=CC=C2)C(=O)C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+1,7,head-tail,AL4_018,C(=O)(C(C(C(C(C(C(C(C(C(C(C(C(C(F)(F)F)(C(F)(F)F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)F
+1,8,head-tail,AL9_047,C1=CC=C(C=C1)CNC(=O)C(C(C(C(C(C(C(C(C(F)(F)Cl)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+1,9,head-tail,AL9_029,CC(=O)N1C(=CC(=N1)C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)C2=CC=CC=C2
+1,10,head-tail,AL1_030,CCOC(=O)C=C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)N=P(C1=CC=CC=C1)(C2=CC=CC=C2)C3=CC=CC=C3
+1,11,head-tail,AL7_020,COC1=CC=C(C=C1)C2=NNC(=C2Cl)C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+2,0,head-tail,AL8_033,COC1=CC(=C(C(=C1)OC)C(C(C(C(C(C(C(C(F)(F)Cl)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)OC
+2,1,head-tail,AL6_005,COC(=O)C(C(C(C(C(C(C(C(C(C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+2,2,head-tail,AL10_004,C(=O)(C(C(C(C(C(C(C(C(C(C(C(C(C(F)(F)F)(C(F)(F)F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)O
+3,0,multi-tail,AL5_040,C1(=NOC(=N1)C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+3,1,multi-tail,AL10_013,C1=C(N(N=C1C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)C(=O)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+3,2,multi-tail,AL7_006,C(C(=O)C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)C(=O)C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+3,3,multi-tail,AL5_005,C1=CC=C(C=C1)C(=O)N2C(=CC(=N2)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+3,4,multi-tail,AL7_000,C1=C(N(N=C1C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)C(=O)C(C(C(F)(F)F)(F)F)(F)F)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F
+3,5,multi-tail,AL5_003,C1=C(NN=C1C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+3,6,multi-tail,AL6_003,C1=C(N(N=C1C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)C(=O)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F
+3,7,multi-tail,AL5_049,C(C(=O)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)C(=O)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+3,8,multi-tail,AL5_033,C1=CC=C(C=C1)N2C(=CC(=N2)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+3,9,multi-tail,AL5_000,C(=O)(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)OC(=O)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+3,10,multi-tail,AL9_040,C1=CC(=CC=C1NC(=O)C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)NC(=O)C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+4,0,no tail,AL2_018,CC1=C2C(=CC=C1)NC(=N2)C(C3=NC4=C(N3C)C=C(C=C4)C(=O)NC(CP(=O)(O)O)C(=O)O)(F)F
+4,1,no tail,AL2_044,C[C@@H](C(=O)NC(=O)[C@@H]1CCCN1[C@@H](C(C)C)C(=O)C(C(=O)NCCC2=CC=CC=C2)(F)F)NC(=O)C
+4,2,no tail,AL4_006,CN1C2=C(C=CC(=C2)C(=O)NC(CP(=O)(O)O)C(=O)O)N=C1C(C3=NC4=C(N3)C(=C(C=C4F)F)F)(F)F
+4,3,no tail,AL1_047,CC(C)[C@@H](C(=O)N[C@@H](CC1=CC=CC=C1)C(=O)C(C(=O)CCC2=CC=CC=C2)(F)F)NC(=O)OCC3=CC=CC=C3
+4,4,no tail,AL7_011,CC12CCC3C(C1CCC2OC(=O)C(C(C(F)(F)F)(F)F)(F)F)CC=C4C3(CCC(=C4)OC(=O)C(F)(F)F)C
+4,5,no tail,AL2_012,C1=CC=C2C(=C1)C=CC=C2CNC(=O)C3=CC=CC(=C3)C4=CC=C(C=C4)C(=O)C(F)(F)P(=O)(O)O
+4,6,no tail,AL7_042,CC(C)N(CC(COC1=CC=CC=C1CC=C)OC(=O)C(C(C(F)(F)F)(F)F)(F)F)C(=O)C(C(C(F)(F)F)(F)F)(F)F
+4,7,no tail,AL6_025,CC(C(C1=CC(=CC=C1)OC(=O)C(C(C(F)(F)F)(F)F)(F)F)OC(=O)C(C(C(F)(F)F)(F)F)(F)F)NC(=O)C(C(C(F)(F)F)(F)F)(F)F
+4,8,no tail,AL5_015,CC(C(C1=CC=C(C=C1)OC(=O)C(C(C(F)(F)F)(F)F)(F)F)OC(=O)C(C(C(F)(F)F)(F)F)(F)F)NC(=O)C(C(C(F)(F)F)(F)F)(F)F
+4,9,no tail,AL5_016,C1=CC(=CC=C1N(CCOC(=O)C(C(C(F)(F)F)(F)F)(F)F)C(=O)C(C(C(F)(F)F)(F)F)(F)F)OC(=O)C(C(C(F)(F)F)(F)F)(F)F
+4,10,no tail,AL6_015,COC1=C(C=CC(=C1)C(CNC(=O)C(C(C(F)(F)F)(F)F)(F)F)OC(=O)C(C(C(F)(F)F)(F)F)(F)F)OC(=O)C(C(C(F)(F)F)(F)F)(F)F
+4,11,no tail,AL3_026,CCOC1=CC=CC=C1OC2=C(OC3=C(C2=O)C=CC(=C3C[NH+]4CCN(CC4)C)[O-])C(F)(F)F
+5,0,no tail,AL6_029,C1=CC(=CC=C1CN(CCOC(=O)C(C(C(F)(F)F)(F)F)(F)F)C(=O)C(C(C(F)(F)F)(F)F)(F)F)OC(=O)C(C(C(F)(F)F)(F)F)(F)F
+5,1,no tail,AL9_037,CCOC(=O)C(C)(CC1=CC(=C(C=C1)OC(=O)C(C(F)(F)F)(F)F)OC(=O)C(C(F)(F)F)(F)F)NC(=O)C(C(F)(F)F)(F)F
+5,2,no tail,AL7_030,CC1(CCCC2(C3C1C(C2(CC3OC(=O)C(C(C(F)(F)F)(F)F)(F)F)C)OC(=O)C(C(C(F)(F)F)(F)F)(F)F)C)C
+6,0,no head group,AL7_024,C1(=C(C(=C(C(=C1C(C(F)(F)F)(F)F)C(C(F)(F)F)(F)F)C(C(F)(F)F)(F)F)C(C(F)(F)F)(F)F)C(C(F)(F)F)(F)F)C(C(F)(F)F)(F)F
+6,1,no head group,AL4_008,C12=C(C3=C(C4=C(C5=C1C(C(C5(F)F)(F)F)(F)F)C(C(C4(F)F)(F)F)(F)F)C(C(C3(F)F)(F)F)(F)F)C(C(C2(F)F)(F)F)(F)F
+6,2,no head group,AL10_029,C(C(C(C(C(C(C(C(C(C(C(F)(F)I)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(C(F)(F)F)(C(F)(F)F)F
+6,3,no head group,AL9_003,C(C(C(C(C(C(C(C(C(C(C(C(C(F)(F)I)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(C(F)(F)F)(C(F)(F)F)F

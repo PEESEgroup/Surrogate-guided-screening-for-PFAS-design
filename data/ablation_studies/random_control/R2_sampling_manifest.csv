@@ -1,0 +1,2 @@
+molecules_in_pool,fail_log_ki_window,fail_ncf,eligible,already_dft_evaluated,eligible_with_existing_label,eligible_after_exclusions,stage_size,seed,bond_choice,min_log_ki,max_log_ki,min_ncf,pool
+100000,29503,97292,1337,477,339,1337,50,20260926,random,-4.0,-1.5,4,data/pubchem_pfas_pool.csv

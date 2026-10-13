@@ -1,0 +1,15 @@
+feature_key,feature_label,comparison,outcome,favorable_direction,estimate,ci_95_lower,ci_95_upper,p_value,plotted_sign_reversed
+contiguous_pf,Contiguous PF-C count,per additional carbon,Calculated log Ki,higher,-0.05870342276393144,-0.13762789814825277,0.02022105262038988,0.14489395195493548,False
+contiguous_pf,Contiguous PF-C count,per additional carbon,DFT C-F BDE,lower,-0.04477597906955877,-0.10096804289958747,0.011416084760469937,0.11834123026834589,True
+cleavage_f_count,CF$_x$: CF$_3$ vs CF$_2$,CF3 versus CF2,Calculated log Ki,higher,0.7401636074961105,0.3496495246245617,1.1306776903676594,0.0002033391500628758,False
+cleavage_f_count,CF$_x$: CF$_3$ vs CF$_2$,CF3 versus CF2,DFT C-F BDE,lower,-1.866860889073967,-2.2308994623114318,-1.5028223158365024,9.086786440206247e-24,True
+total_ncf,$n_{\mathrm{CF}}$,per additional carbon,Calculated log Ki,higher,0.20710573640872348,0.1307002732271354,0.28351119959031157,1.0800905103399756e-07,False
+total_ncf,$n_{\mathrm{CF}}$,per additional carbon,DFT C-F BDE,lower,0.023831114566109278,-0.03125013381786001,0.07891236295007856,0.3964457800305292,True
+oxygen_within_2,O,present versus absent,Calculated log Ki,higher,0.8384279836766453,0.45227778156317067,1.22457818579012,2.085184738615669e-05,False
+oxygen_within_2,O,present versus absent,DFT C-F BDE,lower,0.10283006225676848,-0.13863274396848368,0.3442928684820206,0.40390013645815936,True
+pi_system_1_bond_away,$\pi$,present versus absent,Calculated log Ki,higher,-0.18043909755084098,-0.6384309032525916,0.2775527081509096,0.4400052133161084,False
+pi_system_1_bond_away,$\pi$,present versus absent,DFT C-F BDE,lower,0.9601138101978646,0.5112003108352148,1.4090273095605144,2.7666056045101522e-05,True
+aromatic_atom_within_2,Ar,present versus absent,Calculated log Ki,higher,-0.041518599343107546,-0.42094062471330074,0.3379034260270857,0.8301799064628033,False
+aromatic_atom_within_2,Ar,present versus absent,DFT C-F BDE,lower,-0.26020433296179496,-0.6548750876212321,0.13446642169764217,0.19629002159645614,True
+carbonyl_within_2,C=O,present versus absent,Calculated log Ki,higher,-0.36413659417390354,-0.8602779325169168,0.13200474416910973,0.15029492636277386,False
+carbonyl_within_2,C=O,present versus absent,DFT C-F BDE,lower,-0.7864184620303809,-1.2542683669701464,-0.3185685570906155,0.00098581685869027,True

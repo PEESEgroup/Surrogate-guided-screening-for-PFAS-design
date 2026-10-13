@@ -1,0 +1,12 @@
+architecture,family,head_class,n
+head-tail,PFCA family,ionic,1
+head-tail,PFCA family,ionizable,1
+head-tail,PFCA family,weakly polar,1
+head-tail,non-PFCA,weakly polar,12
+multi-tail,PFCA family,ionizable,1
+multi-tail,non-PFCA,weakly polar,10
+no head group,non-PFCA,none,4
+no tail,PFCA family,weakly polar,9
+no tail,non-PFCA,ionic,4
+no tail,non-PFCA,ionizable,1
+no tail,non-PFCA,weakly polar,1

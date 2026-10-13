@@ -1,0 +1,9 @@
+fast_proxy,full_volume,n,criterion,fraction
+pass,pass,299,-4 < log Ki < -1.5 (acquisition window),0.8846153846153846
+pass,fail,39,-4 < log Ki < -1.5 (acquisition window),0.11538461538461539
+fail,pass,0,-4 < log Ki < -1.5 (acquisition window),0.0
+fail,fail,0,-4 < log Ki < -1.5 (acquisition window),0.0
+pass,pass,86,log Ki > -3 (hit definition),0.25443786982248523
+pass,fail,51,log Ki > -3 (hit definition),0.15088757396449703
+fail,pass,18,log Ki > -3 (hit definition),0.05325443786982249
+fail,fail,183,log Ki > -3 (hit definition),0.5414201183431953

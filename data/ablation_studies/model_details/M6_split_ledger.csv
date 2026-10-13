@@ -1,0 +1,9 @@
+stage,n
+base C-F train rows,8513
+after fragment-pair dedup,5561
+AL label rows offered,487
+final train,6038
+net AL rows kept,477
+AL rows dropped as duplicate pairs,10
+valid,77
+test,240

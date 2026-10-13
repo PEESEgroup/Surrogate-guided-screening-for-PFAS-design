@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+tree.txt
+Code_tree.txt
+
+# heavy data -> Zenodo, not GitHub
+data/al_rounds/
+data/pretrained_checkpoints/
+data/pubchem_pfas_pool.csv
+data/base_bde_dataset.csv
+data/literature/opt_jobs*/
+data/literature/sp_freq*/
+data/literature/figures_v*/
+data/ablation_studies/**/opt_jobs*/
+data/ablation_studies/**/sp_freq*/
+data/figures/*.pdf
+data/figures/*.png
+data/figures/*.svg

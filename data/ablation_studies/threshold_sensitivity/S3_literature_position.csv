@@ -1,0 +1,2 @@
+n,min,max,median,n_below,frac_below,percentile_of_threshold,source_file
+41,103.2067580154367,121.46484692596414,108.69198048314166,12,0.2926829268292683,29.268292682926827,data/literature/figures_v1/Figure_5_structural_similarity_literature_rows.csv

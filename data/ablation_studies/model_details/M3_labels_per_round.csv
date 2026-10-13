@@ -1,0 +1,11 @@
+round,n_selection,n_labels,n_pool,n_labels_with_dft,labels_bde_column,cumulative_labels
+1,50,50,,50,dft_bde,50
+2,50,49,99950.0,49,dft_bde,99
+3,50,50,99901.0,50,dft_bde,149
+4,50,50,99895.0,50,dft_bde,199
+5,50,49,99845.0,49,dft_bde,248
+6,50,49,99798.0,49,dft_bde,297
+7,50,46,99756.0,46,dft_bde,343
+8,50,48,99710.0,48,dft_bde,391
+9,50,48,99662.0,48,dft_bde,439
+10,50,48,99615.0,48,dft_bde,487

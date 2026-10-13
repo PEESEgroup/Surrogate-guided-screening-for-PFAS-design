@@ -1,0 +1,8 @@
+head_class,verdict,n
+ionic,amphiphile,1
+ionic,not amphiphilic,4
+ionisable,amphiphile,2
+ionisable,not amphiphilic,1
+none,not amphiphilic,4
+weakly polar,amphiphile,23
+weakly polar,not amphiphilic,10

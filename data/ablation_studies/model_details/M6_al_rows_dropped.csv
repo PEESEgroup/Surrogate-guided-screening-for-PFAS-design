@@ -1,0 +1,11 @@
+molecule,fragment1,fragment2,bde,pair_key,already_in_base,duplicate_within_al,in_final_train
+C1=NNC(=N1)NC(=O)C(C(C(C(C(=O)NC2=NC=NN2)(F)F)(F)F)(F)F)(F)F,O=C(Nc1ncn[nH]1)[C](F)C(F)(F)C(F)(F)C(F)(F)C(=O)Nc1ncn[nH]1,[F],107.2977361634696,"('O=C(Nc1ncn[nH]1)[C](F)C(F)(F)C(F)(F)C(F)(F)C(=O)Nc1ncn[nH]1', '[F]')",False,True,True
+C1=CC=C(C=C1)N2C(=O)C=C(N2)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F,O=c1cc([C](F)C(F)(F)C(F)(F)C(F)(F)F)[nH]n1-c1ccccc1,[F],103.77514433155623,"('O=c1cc([C](F)C(F)(F)C(F)(F)C(F)(F)F)[nH]n1-c1ccccc1', '[F]')",False,True,True
+CCOC1=CC=C(C=C1)NC(=O)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F,CCOc1ccc(NC(=O)[C](F)C(F)(F)C(F)(F)C(F)(F)F)cc1,[F],109.35368071352612,"('CCOc1ccc(NC(=O)[C](F)C(F)(F)C(F)(F)C(F)(F)F)cc1', '[F]')",False,True,True
+CC(=O)N1C(=CC(=N1)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)C2=CC=CC=C2,CC(=O)n1nc([C](F)C(F)(F)C(F)(F)C(F)(F)F)cc1-c1ccccc1,[F],106.02702841123492,"('CC(=O)n1nc([C](F)C(F)(F)C(F)(F)C(F)(F)F)cc1-c1ccccc1', '[F]')",False,True,True
+C1=NNC(=N1)NC(=O)C(C(C(C(C(=O)NC2=NC=NN2)(F)F)(F)F)(F)F)(F)F,O=C(Nc1ncn[nH]1)[C](F)C(F)(F)C(F)(F)C(F)(F)C(=O)Nc1ncn[nH]1,[F],107.2977361634696,"('O=C(Nc1ncn[nH]1)[C](F)C(F)(F)C(F)(F)C(F)(F)C(=O)Nc1ncn[nH]1', '[F]')",False,True,True
+CC1=CC(=C(C=C1)OC)NC(=O)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F,COc1ccc(C)cc1NC(=O)[C](F)C(F)(F)C(F)(F)C(F)(F)F,[F],108.50053211888506,"('COc1ccc(C)cc1NC(=O)[C](F)C(F)(F)C(F)(F)C(F)(F)F', '[F]')",False,True,True
+COC(=O)C1=CC=C(C=C1)NC(=O)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F,COC(=O)c1ccc(NC(=O)[C](F)C(F)(F)C(F)(F)C(F)(F)F)cc1,[F],108.3638274205184,"('COC(=O)c1ccc(NC(=O)[C](F)C(F)(F)C(F)(F)C(F)(F)F)cc1', '[F]')",False,True,True
+C1=CC=C(C=C1)N2C(=O)C=C(N2)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F,O=c1cc([C](F)C(F)(F)C(F)(F)C(F)(F)F)[nH]n1-c1ccccc1,[F],103.77514433155623,"('O=c1cc([C](F)C(F)(F)C(F)(F)C(F)(F)F)[nH]n1-c1ccccc1', '[F]')",False,True,True
+C1(=C(C(=C(C(=C1F)F)F)F)F)C(C(C(C2=C(C(=C(C(=C2F)F)F)F)F)(F)F)(F)F)(F)F,F[C](c1c(F)c(F)c(F)c(F)c1F)C(F)(F)C(F)(F)c1c(F)c(F)c(F)c(F)c1F,[F],107.7533056830987,"('F[C](c1c(F)c(F)c(F)c(F)c1F)C(F)(F)C(F)(F)c1c(F)c(F)c(F)c(F)c1F', '[F]')",False,True,True
+C1(=C(C(=C(C(=C1F)F)F)F)F)C(C(C(C2=C(C(=C(C(=C2F)F)F)F)F)(F)F)(F)F)(F)F,F[C](c1c(F)c(F)c(F)c(F)c1F)C(F)(F)C(F)(F)c1c(F)c(F)c(F)c(F)c1F,[F],107.7533056830987,"('F[C](c1c(F)c(F)c(F)c(F)c1F)C(F)(F)C(F)(F)c1c(F)c(F)c(F)c(F)c1F', '[F]')",False,True,True

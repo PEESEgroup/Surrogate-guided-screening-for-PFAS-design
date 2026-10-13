@@ -1,0 +1,10 @@
+model_number,model_label,formula,estimate,ci_95_lower,ci_95_upper,p_value,r_squared,n_molecules,n_clusters
+0,"PF-C neighbor presence only
+[contiguous PF-C neighbor present]",dft_bde ~ contiguous_pf_present,-3.9677516134731903,-5.908771425678047,-2.0267318012683333,8.095163734690673e-05,0.14225194499329474,430,182
+1,"Cleavage-site adjusted
+[+ cleavage-carbon fluorination: CF, CF$_2$, CF$_3$]",dft_bde ~ contiguous_pf_present + C(cleavage_f_count),4.262125729222298,0.5069691469279554,8.01728231151664,0.026337669069115076,0.4187705585795426,430,182
+2,"Fluorination-adjusted
+[+ total $n_{\mathrm{CF}}$]",dft_bde ~ contiguous_pf_present + C(cleavage_f_count) + total_ncf,4.680434650468252,1.0307688245179856,8.330100476418519,0.012244456244089102,0.42073809663585293,430,182
+3,"Multivariable local-structure model
+[+ O within 2 bonds; $\pi$ system 1 bond away;
+aromatic atom within 2 bonds; carbonyl within 2 bonds]",dft_bde ~ contiguous_pf_present + C(cleavage_f_count) + total_ncf + oxygen_within_2 + pi_system_1_bond_away + aromatic_atom_within_2 + carbonyl_within_2,5.397702080646841,1.9933649618939815,8.802039199399701,0.0020480647771017246,0.51212135258403,430,182

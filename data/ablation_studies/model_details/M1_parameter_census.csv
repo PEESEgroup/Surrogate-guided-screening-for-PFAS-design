@@ -1,0 +1,55 @@
+parameter,shape,n_elements,dtype,block
+encoder.node_emb.weight,"(128, 6)",768,float32,encoder
+encoder.node_emb.bias,"(128,)",128,float32,encoder
+encoder.edge_emb.weight,"(128, 3)",384,float32,encoder
+encoder.edge_emb.bias,"(128,)",128,float32,encoder
+encoder.layers.0.bond_mlp.0.weight,"(128, 384)",49152,float32,encoder
+encoder.layers.0.bond_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.0.bond_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.0.bond_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.0.atom_mlp.0.weight,"(128, 256)",32768,float32,encoder
+encoder.layers.0.atom_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.0.atom_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.0.atom_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.1.bond_mlp.0.weight,"(128, 384)",49152,float32,encoder
+encoder.layers.1.bond_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.1.bond_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.1.bond_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.1.atom_mlp.0.weight,"(128, 256)",32768,float32,encoder
+encoder.layers.1.atom_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.1.atom_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.1.atom_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.2.bond_mlp.0.weight,"(128, 384)",49152,float32,encoder
+encoder.layers.2.bond_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.2.bond_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.2.bond_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.2.atom_mlp.0.weight,"(128, 256)",32768,float32,encoder
+encoder.layers.2.atom_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.2.atom_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.2.atom_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.3.bond_mlp.0.weight,"(128, 384)",49152,float32,encoder
+encoder.layers.3.bond_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.3.bond_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.3.bond_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.3.atom_mlp.0.weight,"(128, 256)",32768,float32,encoder
+encoder.layers.3.atom_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.3.atom_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.3.atom_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.4.bond_mlp.0.weight,"(128, 384)",49152,float32,encoder
+encoder.layers.4.bond_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.4.bond_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.4.bond_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.4.atom_mlp.0.weight,"(128, 256)",32768,float32,encoder
+encoder.layers.4.atom_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.4.atom_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.4.atom_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.5.bond_mlp.0.weight,"(128, 384)",49152,float32,encoder
+encoder.layers.5.bond_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.5.bond_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.5.bond_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.layers.5.atom_mlp.0.weight,"(128, 256)",32768,float32,encoder
+encoder.layers.5.atom_mlp.0.bias,"(128,)",128,float32,encoder
+encoder.layers.5.atom_mlp.2.weight,"(128, 128)",16384,float32,encoder
+encoder.layers.5.atom_mlp.2.bias,"(128,)",128,float32,encoder
+encoder.readout.weight,"(1, 128)",128,float32,readout
+encoder.readout.bias,"(1,)",1,float32,readout

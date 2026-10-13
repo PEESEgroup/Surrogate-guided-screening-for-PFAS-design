@@ -1,0 +1,7 @@
+panel,selection_role,canonical_SMILES,DFT_C_F_BDE_kcal_mol,calculated_log_Ki,CFx,contiguous_PF_C_count,nCF,O,pi,Ar,C=O
+A,π proximity,O=C(c1ccccc1)n1nc(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,102.94429975514022,-1.9414612819199997,CF2,5,12,absent,present,present,absent
+B,O proximity,O=C(CC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,102.27456621059711,-1.7741441068799988,CF2,7,16,present,present,absent,present
+C,Combined π and O proximity,O=CC(O)C(O)C(O)C(O)COC(=O)NCCCCC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,102.33751877572752,-2.1210170879999994,CF2,6,7,present,present,absent,present
+D,Lowest-BDE eligible hit,FC(F)(F)C(F)(F)c1c(C(F)(F)C(F)(F)F)c(C(F)(F)C(F)(F)F)c(C(F)(F)C(F)(F)F)c(C(F)(F)C(F)(F)F)c1C(F)(F)C(F)(F)F,91.94502235044148,-2.5455131673599993,CF2,1,12,absent,present,present,absent
+E,Extended contiguous PF-C environment,COC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,106.44018894172596,-1.67749245216,CF2,16,17,present,present,absent,present
+F,Carbonyl proximity,CCO[Si](CCCNC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)(OCC)OCC,102.48351648607452,-2.4146604067199995,CF2,6,7,present,present,absent,present

@@ -1,0 +1,10 @@
+setting,value,source
+epochs,49,training.finetune() default
+batch_size,32,training.finetune() default
+learning_rate,0.0005,training.finetune() default
+seed,42,training.finetune() default
+device,cpu,training.finetune() default
+optimizer,torch.optim.Adam,call in pfas_al/training.py
+scheduler,torch.optim.lr_scheduler.ReduceLROnPlateau,call in pfas_al/training.py
+loss,torch.nn.functional.l1_loss,call in pfas_al/training.py
+trainable parameters,encoder.readout only (all others requires_grad=False),pfas_al/training.py

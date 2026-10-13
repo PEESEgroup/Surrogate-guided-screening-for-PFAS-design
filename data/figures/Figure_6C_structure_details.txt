@@ -1,0 +1,42 @@
+6C-A
+Representative quality: π proximity
+SMILES: O=C(c1ccccc1)n1nc(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+DFT C-F BDE: 102.94 kcal mol-1
+Calculated log Ki: -1.94
+Features: CF2; contiguous PF-C count = 5; nCF = 12; O = absent; pi = present; Ar = present; C=O = absent
+
+6C-B
+Representative quality: O proximity
+SMILES: O=C(CC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+DFT C-F BDE: 102.27 kcal mol-1
+Calculated log Ki: -1.77
+Features: CF2; contiguous PF-C count = 7; nCF = 16; O = present; pi = present; Ar = absent; C=O = present
+
+6C-C
+Representative quality: Combined π and O proximity
+SMILES: O=CC(O)C(O)C(O)C(O)COC(=O)NCCCCC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+DFT C-F BDE: 102.34 kcal mol-1
+Calculated log Ki: -2.12
+Features: CF2; contiguous PF-C count = 6; nCF = 7; O = present; pi = present; Ar = absent; C=O = present
+
+6C-D
+Representative quality: Lowest-BDE eligible hit
+SMILES: FC(F)(F)C(F)(F)c1c(C(F)(F)C(F)(F)F)c(C(F)(F)C(F)(F)F)c(C(F)(F)C(F)(F)F)c(C(F)(F)C(F)(F)F)c1C(F)(F)C(F)(F)F
+DFT C-F BDE: 91.95 kcal mol-1
+Calculated log Ki: -2.55
+Features: CF2; contiguous PF-C count = 1; nCF = 12; O = absent; pi = present; Ar = present; C=O = absent
+
+6C-E
+Representative quality: Extended contiguous PF-C environment
+SMILES: COC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+DFT C-F BDE: 106.44 kcal mol-1
+Calculated log Ki: -1.68
+Features: CF2; contiguous PF-C count = 16; nCF = 17; O = present; pi = present; Ar = absent; C=O = present
+
+6C-F
+Representative quality: Carbonyl proximity
+SMILES: CCO[Si](CCCNC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)(OCC)OCC
+DFT C-F BDE: 102.48 kcal mol-1
+Calculated log Ki: -2.41
+Features: CF2; contiguous PF-C count = 6; nCF = 7; O = present; pi = present; Ar = absent; C=O = present
+
