@@ -1,5 +1,7 @@
 # Active Learning for Degradable PFAS Surfactants
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23349216.svg)](https://doi.org/10.5281/zenodo.23349216)
+
 Code and data for *Decoupling Persistence from Interfacial Activity in Per- and
 Polyfluoroalkyl Surfactants using Active Learning*.
 
@@ -60,8 +62,9 @@ frequencies); the reported label is the ZPE-corrected weakest C–F BDE.
 
 ## Reproducing the study
 
-The shipped results (`data/`) let you rebuild the tables and figures without
-rerunning DFT. Each figure is its own module under `pfas_al/figures/` and each
+The results shipped in `data/` let you rebuild the tables and figures without
+rerunning DFT; rerunning the AL loop or the DFT stages also needs the
+[Zenodo archives](#zenodo-archive). Each figure is its own module under `pfas_al/figures/` and each
 stage of the campaign is a workflow module under `pfas_al/workflows/`; run them
 with `python -m`:
 
@@ -75,9 +78,6 @@ python -m pfas_al.workflows.active_learning
 python -m pfas_al.workflows.random_control
 ```
 
-Figure 5 specifically can also be regenerated with the standalone `make_fig5.py`
-at the repository root.
-
 ## Repository layout
 
 ```
@@ -90,18 +90,20 @@ pfas_al/              package: surrogate, acquisition, oracle wrappers, figures
   geometry.py orca.py                             conformers + ORCA DFT oracle
 data/                 shipped results and inputs (see Data, below)
   pubchem_pfas_pool.csv.gz  base_bde_dataset.csv.gz   gzipped input datasets
-  ablation_studies/   source collections + the random-selection control (round_99)
-literature/           literature PFAS set, DFT BDEs, and figures_v1/ outputs
-make_fig5.py          standalone regeneration of Figure 5
+  ablation_studies/   ablation analyses, source collections, random-control summary
+  literature/         literature PFAS set and DFT BDEs
+  al_rounds/          per-cycle AL data            (from Zenodo, not in git)
+  pretrained_checkpoints/  pretrained encoders     (from Zenodo, not in git)
+notebooks/            AL-cycle notebooks
 pyproject.toml
 ```
 
 ## Data
 
 `data/` holds the derived tables behind the paper and the inputs needed to run
-the campaign. `data/ablation_studies/` additionally contains the random-selection
-control (`round_99`) evaluated under the identical DFT protocol, which the
-random-vs-AL comparison draws from.
+the campaign. `data/ablation_studies/` additionally contains the ablation
+analyses and the summary of the random-selection control, which was evaluated
+under the identical DFT protocol and feeds the random-vs-AL comparison.
 
 The two large input datasets are stored gzip-compressed to stay under GitHub's
 100 MB file limit:
@@ -114,11 +116,34 @@ The two large input datasets are stored gzip-compressed to stay under GitHub's
 They are read in place (pandas decompresses `.csv.gz` transparently, and
 `ProjectPaths` points at the compressed files), so there is no need to unzip them.
 
-The heavy campaign outputs are archived on Zenodo rather than in this
-repository: the per-cycle AL rounds (`data/al_rounds/`), the pretrained
-surrogate checkpoints (`data/pretrained_checkpoints/`), and the raw ORCA job
-directories. Download and extract them into `data/` to rerun the loop or the
-DFT-dependent stages. _Zenodo DOI to be added on publication._
+### Zenodo archive
+
+The heavy campaign outputs are archived on Zenodo rather than in this repository:
+<https://zenodo.org/records/23349216> (DOI:
+[10.5281/zenodo.23349216](https://doi.org/10.5281/zenodo.23349216)).
+
+| Archive | Extracts to | Contents |
+|---|---|---|
+| `al_round_01.zip` … `al_round_10.zip` | `data/al_rounds/round_NN/` | Per-cycle pool, selection, DFT labels, fine-tuned checkpoints, ORCA inputs/outputs |
+| `al_rounds_99_random_control.zip` | `data/al_rounds/round_99/` | Random-selection control: selection, labels, ORCA inputs/outputs |
+| `pretrained_checkpoints.zip` | `data/pretrained_checkpoints/` | Surrogate encoders pretrained on BDE-db2 (five seeds) |
+| `literature_dft.zip` | `data/literature/` | DFT jobs and results for the literature PFAS set |
+| `figures.zip` | `data/figures/`, `data/literature/` | Rendered paper and SI figures (PDF/PNG/SVG) |
+
+Paths inside each archive start with `data/`, so extract them at the repository
+root:
+
+```bash
+# from the repository root, with the downloaded archives in ~/Downloads/zenodo
+(cd ~/Downloads/zenodo && shasum -a 256 -c SHA256SUMS.txt)   # verify downloads
+for z in ~/Downloads/zenodo/*.zip; do unzip -q "$z" -d .; done
+```
+
+Only the archives for the stages you rerun are needed: the AL loop needs the
+`al_round_NN.zip` archives and `pretrained_checkpoints.zip`; the random-vs-AL
+comparison needs `al_rounds_99_random_control.zip`. ORCA wavefunction and
+scratch files (`.gbw`, `.densities`, ...) are not archived, since no analysis
+reads them and the included ORCA inputs regenerate them.
 
 ## External data sources
 
@@ -130,4 +155,10 @@ DFT-dependent stages. _Zenodo DOI to be added on publication._
 
 ## Citation
 
-> _Citation and DOI to be added on publication._
+> _Paper citation to be added on publication._
+
+To cite the data:
+
+> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Decoupling
+> Persistence from Interfacial Activity in Per- and Polyfluoroalkyl Surfactants
+> using Active Learning"*. Zenodo. <https://doi.org/10.5281/zenodo.23349216>
