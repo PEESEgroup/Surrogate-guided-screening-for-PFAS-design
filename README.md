@@ -1,4 +1,5 @@
-# Active Learning for Degradable PFAS Surfactants
+# Decoupling C-F Bond Lability from Interfacial Activity in Per- and Polyfluoroalkyl Surfactants using Active Learning
+
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23349216.svg)](https://doi.org/10.5281/zenodo.23349216)
 
