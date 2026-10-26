@@ -159,6 +159,4 @@ reads them and the included ORCA inputs regenerate them.
 
 To cite the data:
 
-> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Decoupling
-> Persistence from Interfacial Activity in Per- and Polyfluoroalkyl Surfactants
-> using Active Learning"*. Zenodo. <https://doi.org/10.5281/zenodo.23349216>
+> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Reconciling C-F Bond Lability with Interfacial Activity in Per- and Polyfluoroalkyl Surfactants through Active-Learning Exploration"*. Zenodo. <https://doi.org/10.5281/zenodo.23349216>
