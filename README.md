@@ -1,4 +1,4 @@
-# Decoupling C-F Bond Lability from Interfacial Activity in Per- and Polyfluoroalkyl Surfactants using Active Learning
+# Reconciling C-F Bond Lability with Interfacial Activity in Per- and Polyfluoroalkyl Surfactants through Active-Learning Exploration 
 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23349216.svg)](https://doi.org/10.5281/zenodo.23349216)
