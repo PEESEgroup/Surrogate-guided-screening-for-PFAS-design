@@ -1,9 +1,9 @@
-# Reconciling C-F Bond Lability with Interfacial Activity in Per- and Polyfluoroalkyl Surfactants through Active-Learning Exploration 
+# Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity 
 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23349216.svg)](https://doi.org/10.5281/zenodo.23349216)
 
-Code and data for *Reconciling C-F Bond Lability with Interfacial Activity in Per- and Polyfluoroalkyl Surfactants through Active-Learning Exploration*.
+Code and data for *Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity*.
 
 This repository runs a closed-loop active-learning (AL) campaign that searches
 PubChem's PFAS inventory for surfactants that keep strong air–water interfacial
