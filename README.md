@@ -159,4 +159,4 @@ reads them and the included ORCA inputs regenerate them.
 
 To cite the data:
 
-> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity"*. Zenodo. <https://doi.org/10.5281/zenodo.23349216>
+> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity"*. Zenodo. <https://zenodo.org/records/25397293>
