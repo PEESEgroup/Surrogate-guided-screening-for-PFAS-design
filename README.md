@@ -1,7 +1,7 @@
 # Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity 
 
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23349216.svg)](https://doi.org/10.5281/zenodo.23349216)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25397293.svg)]([https://doi.org/10.5281/zenodo.25397293)
 
 Code and data for *Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity*.
 
