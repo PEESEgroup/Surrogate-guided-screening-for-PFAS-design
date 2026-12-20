@@ -1,9 +1,10 @@
-# Surrogate-Guided Screening of PFAS for C-F Bond Lability and Air-Water Adsorption 
+# Surrogate-Guided Screening of PFAS for Intrinsic C-F Bond Lability and Surfactant-Like Architecture 
+ 
 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25397293.svg)](https://doi.org/10.5281/zenodo.25397293)
 
-Code and data for *Surrogate-Guided Screening of PFAS for C-F Bond Lability and Air-Water Adsorption*.
+Code and data for *Surrogate-Guided Screening of PFAS for Intrinsic C-F Bond Lability and Surfactant-Like Architecture*.
 
 This repository runs a closed-loop active-learning (AL) campaign that searches
 PubChem's PFAS inventory for surfactants that keep strong air–water interfacial
@@ -159,4 +160,4 @@ reads them and the included ORCA inputs regenerate them.
 
 To cite the data:
 
-> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Surrogate-Guided Screening of PFAS for C-F Bond Lability and Air-Water Adsorption"*. Zenodo. <https://zenodo.org/records/25397293>
+> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Surrogate-Guided Screening of PFAS for Intrinsic C-F Bond Lability and Surfactant-Like Architecture"*. Zenodo. <https://zenodo.org/records/25397293>
