@@ -1,15 +1,15 @@
-# Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity 
+# Surrogate-Guided Screening of PFAS for C-F Bond Lability and Air-Water Adsorption 
 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25397293.svg)](https://doi.org/10.5281/zenodo.25397293)
 
-Code and data for *Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity*.
+Code and data for *Surrogate-Guided Screening of PFAS for C-F Bond Lability and Air-Water Adsorption*.
 
 This repository runs a closed-loop active-learning (AL) campaign that searches
 PubChem's PFAS inventory for surfactants that keep strong air–water interfacial
 activity while carrying a weak (more degradable) C–F bond. A fragment-pair
 message-passing surrogate proposes candidates, a DFT oracle scores their weakest
-C–F bond-dissociation energy (BDE), and the confirmed labels are folded back into
+C–F bond dissociation energy (BDE), and the confirmed labels are folded back into
 the surrogate over ten acquisition cycles.
 
 ```
@@ -159,4 +159,4 @@ reads them and the included ORCA inputs regenerate them.
 
 To cite the data:
 
-> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Surrogate-Guided Screening of PFAS for C-F Bond Lability and Interfacial Activity"*. Zenodo. <https://zenodo.org/records/25397293>
+> Sheshanarayana, R., & You, F. *Data and model checkpoints for "Surrogate-Guided Screening of PFAS for C-F Bond Lability and Air-Water Adsorption"*. Zenodo. <https://zenodo.org/records/25397293>
